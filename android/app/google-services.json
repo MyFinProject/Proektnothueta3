@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872491947245",
+    "project_id": "hueta-3",
+    "storage_bucket": "hueta-3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872491947245:android:e8a2cf374ca3b374eba8e4",
+        "android_client_info": {
+          "package_name": "console.firebase.google.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbYZJsggi7Li_9Xd2UZXdO5YImSys_t2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
